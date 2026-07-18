@@ -1,0 +1,79 @@
+# ==========================
+# Python
+# ==========================
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Compiled extensions
+*.so
+
+# ==========================
+# Virtual Environments
+# ==========================
+
+venv/
+.venv/
+env/
+ENV/
+
+# ==========================
+# IDEs
+# ==========================
+
+.vscode/
+.idea/
+
+# ==========================
+# Jupyter
+# ==========================
+
+.ipynb_checkpoints/
+
+# ==========================
+# Operating System Files
+# ==========================
+
+.DS_Store
+Thumbs.db
+
+# ==========================
+# Python Cache & Testing
+# ==========================
+
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+
+# ==========================
+# Environment Variables
+# ==========================
+
+.env
+
+# ==========================
+# Project Data
+# ==========================
+
+# competition datasets
+data/*.csv
+data/*.xlsx
+data/*.xls
+
+# Keep the folder structure
+!data/.gitkeep
+
+# ==========================
+# Project Outputs
+# ==========================
+
+outputs/*
+!outputs/.gitkeep
+
+# ==========================
+# Logs
+# ==========================
+
+*.log
