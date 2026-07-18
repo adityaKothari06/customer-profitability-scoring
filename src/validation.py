@@ -1,6 +1,4 @@
 """
-validation.py
-
 Validation utilities for the Customer Profitability Ranking project.
 """
 

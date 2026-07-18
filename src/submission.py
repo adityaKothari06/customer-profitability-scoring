@@ -1,6 +1,4 @@
 """
-submission.py
-
 Creates the final competition submission file.
 """
 

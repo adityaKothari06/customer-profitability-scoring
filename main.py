@@ -12,7 +12,7 @@ DATA_PATH = "data/campus_challenge_data.csv"
 ID_COL = "id"
 TOP_PCT = 0.20
 OUTPUT_DIR = "outputs"
-SUBMISSION_FILE = "submission_v5.xlsx"
+SUBMISSION_FILE = "submission_v6.xlsx"
 
 from src.preprocessing import preprocess
 from src.scoring import score_customers

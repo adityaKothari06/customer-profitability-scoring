@@ -128,6 +128,7 @@ Several weight configurations were evaluated throughout the competition.
 | v4 | 0.805 |
 | v5 | **0.824** |
 | v6 | 0.823 |
+| v6 | 0.838 |
 
 The experiments demonstrated that customer spending behaviour contributed more to profitability than aggressive weighting of risk-related features.
 
@@ -157,7 +158,7 @@ The experiments demonstrated that customer spending behaviour contributed more t
 
 - Dataset Size: **500,000 customers**
 - Features Used: **23**
-- Final Leaderboard Score: **0.824**
+- Final Leaderboard Score: **0.838**
 - Ranking Method: Weighted Business Scoring Framework
 
 ---
